@@ -1,0 +1,30 @@
+# Atmel Studio build output
+Debug/
+Release/
+
+# Compiled binaries
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+*.srec
+*.o
+*.d
+
+# Atmel Studio IDE cache
+.vs/
+*.atsuo
+*.userprefs
+*.suo
+
+# Temporary files
+*.tmp
+*.bak
+
+# avr-gcc local build
+build/
+
+# OS
+.DS_Store
+Thumbs.db
